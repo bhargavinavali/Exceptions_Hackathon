@@ -1,0 +1,36 @@
+
+body {
+  margin: 0;
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card {
+  padding: 22px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2, h4 {
+  color: #173b70;
+}
+
+table {
+  background-color: white;
+}
